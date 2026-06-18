@@ -1,0 +1,15 @@
+algorithm,variant,data_size,cpu_time_ms,gpu_time_ms,speedup
+sorting,bitonic,1000,12.3456,2.1345,5.78
+sorting,bitonic,10000,156.7890,8.4567,18.54
+sorting,bitonic,100000,1845.2301,45.6789,40.42
+matrix,multiply,100,45.6789,1.2345,37.02
+matrix,multiply,500,2345.1011,45.6789,51.35
+matrix,multiply,1000,18765.4321,123.4567,152.00
+image,blur,262144,1234.5678,23.4567,52.65
+image,blur,1048576,4987.6543,67.8901,73.46
+prefix,scan,10000,1.2345,0.4567,2.70
+prefix,scan,100000,12.3456,2.3456,5.27
+prefix,scan,1000000,145.6789,12.3456,11.80
+floyd,warshall,256,345.6789,15.4321,22.41
+floyd,warshall,512,2890.1234,98.7654,29.26
+floyd,warshall,1024,23123.4567,876.5432,26.38

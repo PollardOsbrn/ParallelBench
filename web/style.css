@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    background: linear-gradient(135deg, #6C63FF, #FF6B6B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.3rem;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Upload */
+.upload-area {
+    border: 2px dashed #333;
+    border-radius: 12px;
+    padding: 3rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    background: #12122a;
+}
+
+.upload-area:hover {
+    border-color: #6C63FF;
+    background: #18183a;
+}
+
+.upload-area p {
+    margin: 0.5rem 0;
+}
+
+.upload-area a {
+    color: #6C63FF;
+    text-decoration: none;
+}
+
+.sample-hint {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 0.75rem !important;
+}
+
+/* Sections */
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    color: #fff;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.card {
+    background: #12122a;
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.card-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #6C63FF;
+}
+
+.card-label {
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 0.25rem;
+}
+
+/* Chart Controls */
+.chart-controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.chart-controls select {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border: 1px solid #333;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.chart-controls label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #999;
+}
+
+.chart-container {
+    background: #12122a;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+/* Table */
+.table-wrapper {
+    overflow-x: auto;
+    background: #12122a;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #1a1a2e;
+}
+
+th {
+    color: #6C63FF;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+tr:hover {
+    background: #1a1a2e;
+}
+
+td:last-child {
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #555;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #1a1a2e;
+}

@@ -1,0 +1,44 @@
+# ignore everything build
+build/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# data ig
+data/generated/
+data/benchmark_results/
+*.csv
+!data/benchmark_results_sample.csv
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# config local
+config/local_*
+
+# ignore large files
+data/test_inputs/*.raw
+data/test_inputs/*.ppm
